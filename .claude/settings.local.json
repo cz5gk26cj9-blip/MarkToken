@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dotnet run *)",
+      "WebSearch",
+      "Bash(dotnet script *)",
+      "Bash(dotnet clean *)",
+      "Bash(dotnet build *)",
+      "Bash(curl -X POST http://127.0.0.1:5000/api/purchase/send -H 'Content-Type: application/json' -d '{\"amount\":1000000000,\"destination\":\"0QBPRct4ndQqCMPyT8ilnuClagXKqlI6ZAKd3D0vlbqNQKo_\",\"response\":\"0QBPRct4ndQqCMPyT8ilnuClagXKqlI6ZAKd3D0vlbqNQKo_\",\"referrer\":null,\"forwardTon\":10000000,\"valueTon\":100000000}')",
+      "Bash(curl -X POST http://127.0.0.1:5000/api/purchase/create -H 'Content-Type: application/json' -d '{\"amount\":1000000000,\"destination\":\"0QBPRct4ndQqCMPyT8ilnuClagXKqlI6ZAKd3D0vlbqNQKo_\",\"response\":\"0QBPRct4ndQqCMPyT8ilnuClagXKqlI6ZAKd3D0vlbqNQKo_\",\"referrer\":null,\"forwardTon\":10000000,\"valueTon\":100000000}')",
+      "Bash(curl -s -X POST http://127.0.0.1:5000/api/purchase/create -H 'Content-Type: application/json' -d '{\"amount\":1000000000,\"destination\":\"0QBPRct4ndQqCMPyT8ilnuClagXKqlI6ZAKd3D0vlbqNQKo_\",\"response\":\"0QBPRct4ndQqCMPyT8ilnuClagXKqlI6ZAKd3D0vlbqNQKo_\",\"referrer\":null,\"forwardTon\":10000000,\"valueTon\":100000000}')",
+      "Bash(pkill -f \"dotnet\")",
+      "Bash(curl -s -X POST http://127.0.0.1:5000/api/purchase/send -H 'Content-Type: application/json' -d '{\"amount\":1000000000,\"destination\":\"0QBPRct4ndQqCMPyT8ilnuClagXKqlI6ZAKd3D0vlbqNQKo_\",\"response\":\"0QBPRct4ndQqCMPyT8ilnuClagXKqlI6ZAKd3D0vlbqNQKo_\",\"referrer\":null,\"forwardTon\":10000000,\"valueTon\":100000000}')"
+    ]
+  }
+}
